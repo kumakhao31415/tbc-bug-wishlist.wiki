@@ -1,8 +1,5 @@
 # SSC
 
-<details>
-<summary>Click to expand!</summary>
-
 ## Hydross
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/765460-hydross-the-unstable.jpg" width="200">
@@ -65,15 +62,10 @@
     - Khamara
 <br/><br/><br/><br/><br/><br/>
 
-</details>
-
 # TK
-<details>
-<summary>Click to expand!</summary>
 
 ## Al'ar
 
 ## Void Reaver
 
 ## Kael'thas
-</details>
