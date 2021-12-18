@@ -82,6 +82,12 @@
     - Khamara
 <br/><br/><br/><br/><br/><br/>
 
+## High Astromancer Solarian
+
+<img align="right" src="https://gamepedia.cursecdn.com/wowpedia/thumb/c/c5/Astromancer_Solarian.jpg/1200px-Astromancer_Solarian.jpg" width="200">
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ## Kael'thas
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/412853-kaelthas-sunstrider.jpg" width="200">
@@ -89,4 +95,10 @@
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
   - MS
     - Khamara
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+## Trash
+
+<img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/28963-star-scryer.jpg" width="200">
+
 <br/><br/><br/><br/><br/><br/>
