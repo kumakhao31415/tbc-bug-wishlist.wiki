@@ -1,6 +1,6 @@
 # SSC
 
-## Hydross
+## Hydross the Unstable
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/765460-hydross-the-unstable.jpg" width="200">
 
@@ -12,7 +12,7 @@
     - Khamara
 <br/><br/><br/><br/>
 
-## Lurker
+## The Lurker Below
 
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/4/49/The_Lurker_Below_HS.jpg" width="200">
 
@@ -21,7 +21,7 @@
     - Khamara
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
-## Leotheras
+## Leotheras the Blind
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804048-leotheras-the-blind.jpg" width="200">
 
@@ -32,7 +32,7 @@
 
 
 
-## Karathress
+## Fathom-Lord Karathress
 
 <img align="right" src="https://vignette.wikia.nocookie.net/wowwiki/images/a/a2/Fathom-Lord_Karathress.jpg/revision/latest?cb=20091227144751" width="200">
 
@@ -41,7 +41,13 @@
     - Khamara
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
-## Vashj
+## Morogrim Tidewalker
+
+<img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804046-morogrim-tidewalker.jpg" width="200">
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+## Lady Vashj
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/547533-lady-vashj-new-model.jpg" width="200">
 
