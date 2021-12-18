@@ -66,6 +66,27 @@
 
 ## Al'ar
 
+<img align="right" src="https://gamepedia.cursecdn.com/wowpedia/9/93/Al'ar2.jpg" width="200">
+
+- [Gloves of the Searing Grip](https://tbc.wowhead.com/item=29947)
+  - MS
+    - Khamara
+<br/><br/><br/><br/><br/><br/>
+
 ## Void Reaver
 
+<img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/47202-void-reaver.jpg" width="200">
+
+- [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
+  - MS
+    - Khamara
+<br/><br/><br/><br/><br/><br/>
+
 ## Kael'thas
+
+<img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/412853-kaelthas-sunstrider.jpg" width="200">
+
+- [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
+  - MS
+    - Khamara
+<br/><br/><br/><br/><br/><br/>
