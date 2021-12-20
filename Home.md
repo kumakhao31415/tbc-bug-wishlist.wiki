@@ -26,8 +26,11 @@
 
 <img align="right" src="https://vignette.wikia.nocookie.net/wowwiki/images/a/a2/Fathom-Lord_Karathress.jpg/revision/latest?cb=20091227144751" width="200">
 
+- [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
+  - Gorkhor
 - [Bloodsea Brigand's Vest](https://tbc.wowhead.com/item=30101)
   - Khamara
+
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Morogrim Tidewalker
@@ -62,6 +65,8 @@
 
 - [Gloves of the Searing Grip](https://tbc.wowhead.com/item=29947)
   - Khamara
+  - Gorkhor
+
 <br/><br/><br/><br/><br/><br/>
 
 ## Void Reaver
@@ -70,6 +75,8 @@
 
 - [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
   - Khamara
+  - Gorkhor
+
 <br/><br/><br/><br/><br/><br/>
 
 ## High Astromancer Solarian
