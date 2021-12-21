@@ -56,6 +56,11 @@
   - Monchul
 - [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
   - Monchul
+- [Cobra-Lash Boots](https://tbc.wowhead.com/item=30104)
+  - Beastwood
+- [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
+  - Beastwood
+
 <br/><br/><br/><br/><br/><br/>
 
 ## Trash
@@ -75,6 +80,10 @@
 - [Gloves of the Searing Grip](https://tbc.wowhead.com/item=29947)
   - Khamara
   - Gorkhor
+- [Talon of the Phoenix](https://tbc.wowhead.com/item=32944)
+  - Beastwood
+- [Claw of the Phoenix](https://tbc.wowhead.com/item=29948)
+  - Beastwood
 
 <br/><br/><br/><br/><br/><br/>
 
@@ -92,6 +101,10 @@
 
 - [Wand of the Forgotten Star](https://tbc.wowhead.com/item=29982)
   - Monchul
+- [Vambraces of Ending](https://tbc.wowhead.com/item=29966)
+  - Beastwood
+- [Star-Strider Boots](https://tbc.wowhead.com/item=29951)
+  - Beastwood
 
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/thumb/c/c5/Astromancer_Solarian.jpg/1200px-Astromancer_Solarian.jpg" width="200">
 
@@ -104,12 +117,23 @@
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
   - Khamara
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - Monchul
-
+  - Monchul, Beastwood
+- [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
+  - Beastwood
+- [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
+  - Beastwood
+- [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
+  - Beastwood
+- [Band of the Ranger-General](https://tbc.wowhead.com/item=29997)
+  - Beastwood
+- [Leggings of Murderous Intent](https://tbc.wowhead.com/item=29995)
+  - Beastwood
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Trash
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/28963-star-scryer.jpg" width="200">
 
+- [Bands of the Celestial Archer](https://tbc.wowhead.com/item=30026)
+  - Beastwood
 <br/><br/><br/><br/><br/><br/>
