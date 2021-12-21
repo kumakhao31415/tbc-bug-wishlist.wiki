@@ -4,6 +4,9 @@
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/765460-hydross-the-unstable.jpg" width="200">
 
+- [Fathomstone](https://tbc.wowhead.com/item=30049)
+  - Monchul
+
 <br/><br/><br/><br/><br/><br/><br/>
 
 ## The Lurker Below
@@ -47,6 +50,12 @@
   - Khamara
 - [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
   - Khamara
+- [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
+  - Monchul
+- [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
+  - Monchul
+- [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
+  - Monchul
 <br/><br/><br/><br/><br/><br/>
 
 ## Trash
@@ -81,6 +90,9 @@
 
 ## High Astromancer Solarian
 
+- [Wand of the Forgotten Star](https://tbc.wowhead.com/item=29982)
+  - Monchul
+
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/thumb/c/c5/Astromancer_Solarian.jpg/1200px-Astromancer_Solarian.jpg" width="200">
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
@@ -91,6 +103,9 @@
 
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
   - Khamara
+- [Verdant Sphere](https://tbc.wowhead.com/item=32405)
+  - Monchul
+
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Trash
