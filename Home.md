@@ -6,14 +6,21 @@
 
 - [Fathomstone](https://tbc.wowhead.com/item=30049)
   - Monchul
+- [Ranger-General's Chestguard](https://tbc.wowhead.com/item=30054/ranger-generals-chestguard)
+  - Kabank
+- [Ring of Lethality](https://tbc.wowhead.com/item=30052/ring-of-lethality)
+  - Kabank
 
-<br/><br/><br/><br/><br/><br/><br/>
+<br/><br/>
 
 ## The Lurker Below
 
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/4/49/The_Lurker_Below_HS.jpg" width="200">
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+- [Grove-Bands of Remulos](https://tbc.wowhead.com/item=30062/grove-bands-of-remulos)
+  - (Muus)
+
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Leotheras the Blind
 
@@ -21,7 +28,14 @@
 
 - [T5 - Gloves of the Vanquished Defender](https://tbc.wowhead.com/item=30240)
   - Khamara
-<br/><br/><br/><br/><br/><br/><br/><br/>
+- [Tsunami Talisman](https://tbc.wowhead.com/item=30627/tsunami-talisman)
+  - Kabank
+- [Fang of the Leviathan](https://tbc.wowhead.com/item=30095/fang-of-the-leviathan)
+  - Malachai
+- [Orca-Hide Boots](https://tbc.wowhead.com/item=30092/orca-hide-boots)
+  - Muus
+
+<br/><br/>
 
 
 
@@ -31,10 +45,12 @@
 
 - [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
   - Gorkhor
+- [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
+  - Malachai
 - [Bloodsea Brigand's Vest](https://tbc.wowhead.com/item=30101)
   - Khamara
 
-<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/>
 
 ## Morogrim Tidewalker
 
@@ -46,22 +62,24 @@
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/547533-lady-vashj-new-model.jpg" width="200">
 
+- [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
+  - Khamara, (Mankie)
+- [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
+  - Monchul, Kabank
+- [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
+  - Malachai
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
   - Khamara
-- [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
-  - Khamara
 - [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
-  - Monchul
-- [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - Monchul
 - [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
   - Monchul
 - [Cobra-Lash Boots](https://tbc.wowhead.com/item=30104)
-  - Beastwood
+  - Beastwood, Kabank
 - [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
-  - Beastwood
-
-<br/><br/><br/><br/><br/><br/>
+  - Beastwood, Kabank
+- [Lightfathom Scepter](https://tbc.wowhead.com/item=30108/lightfathom-scepter)
+  - Mankie
 
 ## Trash
 
@@ -69,7 +87,7 @@
 
 - [Wildfury Greatstaff](https://tbc.wowhead.com/item=30021)
   - Khamara
-<br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 # TK
 
@@ -78,62 +96,69 @@
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/9/93/Al'ar2.jpg" width="200">
 
 - [Gloves of the Searing Grip](https://tbc.wowhead.com/item=29947)
-  - Khamara
-  - Gorkhor
+  - Khamara, Gorkhor
 - [Talon of the Phoenix](https://tbc.wowhead.com/item=32944)
   - Beastwood
 - [Claw of the Phoenix](https://tbc.wowhead.com/item=29948)
-  - Beastwood
-
-<br/><br/><br/><br/><br/><br/>
+  - Beastwood, Kabank
+- [Netherbane](https://tbc.wowhead.com/item=29924/netherbane)
+  - Kabank
+- [Tome of Fiery Redemption](https://tbc.wowhead.com/item=30447/tome-of-fiery-redemption)
+  - Malachai
 
 ## Void Reaver
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/47202-void-reaver.jpg" width="200">
 
 - [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
-  - Khamara
-  - Gorkhor
+  - Khamara, Gorkhor, (Mankie), (Muus)
+- [Wristguards of Determination](https://tbc.wowhead.com/item=32515/wristguards-of-determination)
+  - Malachai
+- [Girdle of Zaetar](https://tbc.wowhead.com/item=29984/girdle-of-zaetar)
+  - (Muus)
 
-<br/><br/><br/><br/><br/><br/>
+<br/><br/>
 
 ## High Astromancer Solarian
+
+<img align="right" src="https://gamepedia.cursecdn.com/wowpedia/thumb/c/c5/Astromancer_Solarian.jpg/1200px-Astromancer_Solarian.jpg" width="200">
 
 - [Wand of the Forgotten Star](https://tbc.wowhead.com/item=29982)
   - Monchul
 - [Vambraces of Ending](https://tbc.wowhead.com/item=29966)
-  - Beastwood
+  - Beastwood, Kabank
 - [Star-Strider Boots](https://tbc.wowhead.com/item=29951)
-  - Beastwood
+  - Beastwood, Kabank
 
-<img align="right" src="https://gamepedia.cursecdn.com/wowpedia/thumb/c/c5/Astromancer_Solarian.jpg/1200px-Astromancer_Solarian.jpg" width="200">
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/>
 
 ## Kael'thas
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/412853-kaelthas-sunstrider.jpg" width="200">
 
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
-  - Khamara
+  - Khamara, Mankie
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - Monchul, Beastwood
+  - Monchul, Beastwood, Malachai, Mankie
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
-  - Beastwood
+  - Beastwood, Kabank
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
-  - Beastwood
+  - Beastwood, Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
-  - Beastwood
+  - Beastwood, Kabank
 - [Band of the Ranger-General](https://tbc.wowhead.com/item=29997)
   - Beastwood
 - [Leggings of Murderous Intent](https://tbc.wowhead.com/item=29995)
   - Beastwood
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+- [Sunshower Light Cloak](https://tbc.wowhead.com/item=29989/sunshower-light-cloak)
+  - (Mankie)
 
 ## Trash
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/28963-star-scryer.jpg" width="200">
 
 - [Bands of the Celestial Archer](https://tbc.wowhead.com/item=30026)
-  - Beastwood
+  - Beastwood, Kabank
+- [Seventh Ring of the Tirisfalen](https://tbc.wowhead.com/item=30028/seventh-ring-of-the-tirisfalen)
+  - Malachai
 <br/><br/><br/><br/><br/><br/>
