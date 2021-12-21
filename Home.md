@@ -28,6 +28,7 @@
 
 - [T5 - Gloves of the Vanquished Defender](https://tbc.wowhead.com/item=30240)
   - Khamara
+---
 - [Tsunami Talisman](https://tbc.wowhead.com/item=30627/tsunami-talisman)
   - Kabank
 - [Fang of the Leviathan](https://tbc.wowhead.com/item=30095/fang-of-the-leviathan)
@@ -47,6 +48,7 @@
   - Gorkhor
 - [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
   - Malachai
+---
 - [Bloodsea Brigand's Vest](https://tbc.wowhead.com/item=30101)
   - Khamara
 
@@ -68,6 +70,7 @@
   - Monchul, Kabank
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
   - Malachai
+---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
   - Khamara
 - [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
@@ -112,6 +115,7 @@
 
 - [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
   - Khamara, Gorkhor, (Mankie), (Muus)
+---
 - [Wristguards of Determination](https://tbc.wowhead.com/item=32515/wristguards-of-determination)
   - Malachai
 - [Girdle of Zaetar](https://tbc.wowhead.com/item=29984/girdle-of-zaetar)
@@ -138,11 +142,12 @@
 
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
   - Khamara, Mankie
+- [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
+  - Beastwood, Kabank
+---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
   - Monchul, Beastwood, Malachai, Mankie
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
-  - Beastwood, Kabank
-- [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - Beastwood, Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
   - Beastwood, Kabank
