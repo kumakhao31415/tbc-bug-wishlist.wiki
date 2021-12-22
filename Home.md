@@ -34,7 +34,7 @@
 - [Fang of the Leviathan](https://tbc.wowhead.com/item=30095/fang-of-the-leviathan)
   - Malachai
 - [Orca-Hide Boots](https://tbc.wowhead.com/item=30092/orca-hide-boots)
-  - Muus
+  - Muus, (Avery)
 
 <br/><br/>
 
@@ -69,7 +69,7 @@
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - Monchul, Kabank
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
-  - Malachai
+  - Malachai, Avery
 ---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
   - Khamara
@@ -82,7 +82,7 @@
 - [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
   - Beastwood, Kabank
 - [Lightfathom Scepter](https://tbc.wowhead.com/item=30108/lightfathom-scepter)
-  - Mankie
+  - Mankie, Avery
 
 ## Trash
 
@@ -144,9 +144,11 @@
   - Khamara, Mankie
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - Beastwood, Kabank
+- [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
+  - Avery
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - Monchul, Beastwood, Malachai, Mankie
+  - Monchul, Beastwood, Malachai, Mankie, Avery
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - Beastwood, Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
@@ -157,6 +159,8 @@
   - Beastwood
 - [Sunshower Light Cloak](https://tbc.wowhead.com/item=29989/sunshower-light-cloak)
   - (Mankie)
+- [Sunhawk Leggings](https://tbc.wowhead.com/item=29991/sunhawk-leggings)
+  - Avery
 
 ## Trash
 
