@@ -67,7 +67,7 @@
 - [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
   - Khamara, (Mankie)
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
-  - Monchul, Kabank
+  - Monchul, Kabank, Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
   - Malachai, Avery
 ---
@@ -108,6 +108,8 @@
   - Kabank
 - [Tome of Fiery Redemption](https://tbc.wowhead.com/item=30447/tome-of-fiery-redemption)
   - Malachai
+- [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
+  - Portalboi
 
 ## Void Reaver
 
@@ -143,12 +145,12 @@
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
   - Khamara, Mankie
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
-  - Beastwood, Kabank
+  - Beastwood, Kabank, Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
   - Avery
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - Monchul, Beastwood, Malachai, Mankie, Avery
+  - Monchul, Beastwood, Malachai, Mankie, Avery, Portalboi
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - Beastwood, Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
@@ -161,6 +163,12 @@
   - (Mankie)
 - [Sunhawk Leggings](https://tbc.wowhead.com/item=29991/sunhawk-leggings)
   - Avery
+- [Gauntlets of the Sun King](https://tbc.wowhead.com/item=29987)
+  - Portalboi
+- [The Nexus Key](https://tbc.wowhead.com/item=29988)
+  - Portalboi
+- [Royal Cloak of the Sunstriders](https://tbc.wowhead.com/item=29992)
+  - Portalboi
 
 ## Trash
 
