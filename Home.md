@@ -19,6 +19,8 @@
 
 - [Grove-Bands of Remulos](https://tbc.wowhead.com/item=30062/grove-bands-of-remulos)
   - (Muus)
+- [Velvet Boots of the Guardian](https://tbc.wowhead.com/item=30067)
+  - (Valletto)
 
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -47,7 +49,7 @@
 - [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
   - Gorkhor
 - [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
-  - Malachai
+  - Malachai, Valletto
 ---
 - [Bloodsea Brigand's Vest](https://tbc.wowhead.com/item=30101)
   - Khamara
@@ -76,7 +78,7 @@
 - [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
   - Monchul
 - [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
-  - Monchul
+  - Monchul, (Valletto)
 - [Cobra-Lash Boots](https://tbc.wowhead.com/item=30104)
   - Beastwood, Kabank
 - [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
@@ -109,7 +111,7 @@
 - [Tome of Fiery Redemption](https://tbc.wowhead.com/item=30447/tome-of-fiery-redemption)
   - Malachai
 - [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
-  - Portalboi
+  - Portalboi, Valletto
 
 ## Void Reaver
 
@@ -147,10 +149,10 @@
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - Beastwood, Kabank, Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
-  - Avery
+  - Avery, (Valletto)
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - Monchul, Beastwood, Malachai, Mankie, Avery, Portalboi
+  - Monchul, Beastwood, Malachai, Mankie, Avery, Portalboi, Valletto
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - Beastwood, Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
@@ -166,9 +168,9 @@
 - [Gauntlets of the Sun King](https://tbc.wowhead.com/item=29987)
   - Portalboi
 - [The Nexus Key](https://tbc.wowhead.com/item=29988)
-  - Portalboi
+  - Portalboi, Valletto
 - [Royal Cloak of the Sunstriders](https://tbc.wowhead.com/item=29992)
-  - Portalboi
+  - Portalboi, (Valletto)
 
 ## Trash
 
