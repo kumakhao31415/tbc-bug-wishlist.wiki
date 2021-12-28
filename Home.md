@@ -5,11 +5,11 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/765460-hydross-the-unstable.jpg" width="200">
 
 - [Fathomstone](https://tbc.wowhead.com/item=30049)
-  - Monchul
+  - ![warlock] Monchul
 - [Ranger-General's Chestguard](https://tbc.wowhead.com/item=30054/ranger-generals-chestguard)
-  - Kabank
+  - ![hunter] Kabank
 - [Ring of Lethality](https://tbc.wowhead.com/item=30052/ring-of-lethality)
-  - Kabank
+  - ![hunter] Kabank
 
 <br/><br/>
 
@@ -18,9 +18,9 @@
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/4/49/The_Lurker_Below_HS.jpg" width="200">
 
 - [Grove-Bands of Remulos](https://tbc.wowhead.com/item=30062/grove-bands-of-remulos)
-  - (Muus)
+  - ![druid] (Muus)
 - [Velvet Boots of the Guardian](https://tbc.wowhead.com/item=30067)
-  - (Valletto)
+  - ![shaman] (Valletto) 
 
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -29,14 +29,15 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804048-leotheras-the-blind.jpg" width="200">
 
 - [T5 - Gloves of the Vanquished Defender](https://tbc.wowhead.com/item=30240)
-  - Khamara
+  - ![druid] Khamara
+
 ---
 - [Tsunami Talisman](https://tbc.wowhead.com/item=30627/tsunami-talisman)
-  - Kabank
+  - ![hunter] Kabank
 - [Fang of the Leviathan](https://tbc.wowhead.com/item=30095/fang-of-the-leviathan)
-  - Malachai
+  - ![paladin] Malachai 
 - [Orca-Hide Boots](https://tbc.wowhead.com/item=30092/orca-hide-boots)
-  - Muus, (Avery)
+  - ![druid] Muus, ![shaman] (Avery)
 
 <br/><br/>
 
@@ -47,12 +48,12 @@
 <img align="right" src="https://vignette.wikia.nocookie.net/wowwiki/images/a/a2/Fathom-Lord_Karathress.jpg/revision/latest?cb=20091227144751" width="200">
 
 - [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
-  - Gorkhor
+  - ![warrior] Gorkhor
 - [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
-  - Malachai, Valletto
+  - ![paladin] Malachai, ![shaman] Valletto
 ---
 - [Bloodsea Brigand's Vest](https://tbc.wowhead.com/item=30101)
-  - Khamara
+  - ![druid] Khamara
 
 <br/><br/><br/><br/>
 
@@ -67,31 +68,31 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/547533-lady-vashj-new-model.jpg" width="200">
 
 - [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
-  - Khamara, (Mankie)
+  - ![druid] Khamara, ![druid] (Mankie)
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
-  - Monchul, Kabank, Portalboi
+  - ![paladin] Monchul, ![hunter] Kabank, ![mage] Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
-  - Malachai, Avery
+  - ![paladin] Malachai, ![shaman] Avery
 ---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
-  - Khamara
+  - ![druid] Khamara
 - [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
-  - Monchul
+  - ![warlock] Monchul
 - [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
-  - Monchul, (Valletto)
+  - ![warlock] Monchul, ![shaman] (Valletto)
 - [Cobra-Lash Boots](https://tbc.wowhead.com/item=30104)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Lightfathom Scepter](https://tbc.wowhead.com/item=30108/lightfathom-scepter)
-  - Mankie, Avery
+  - ![druid] Mankie, ![shaman] Avery
 
 ## Trash
 
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/4/45/Tidewalker_depth-seer.jpg" width="200">
 
 - [Wildfury Greatstaff](https://tbc.wowhead.com/item=30021)
-  - Khamara
+  - ![druid] Khamara
 <br/><br/><br/><br/><br/><br/><br/>
 
 # TK
@@ -101,29 +102,29 @@
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/9/93/Al'ar2.jpg" width="200">
 
 - [Gloves of the Searing Grip](https://tbc.wowhead.com/item=29947)
-  - Khamara, Gorkhor
+  - ![druid] Khamara, ![warrior] Gorkhor
 - [Talon of the Phoenix](https://tbc.wowhead.com/item=32944)
-  - Beastwood
+  - ![hunter] Beastwood
 - [Claw of the Phoenix](https://tbc.wowhead.com/item=29948)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Netherbane](https://tbc.wowhead.com/item=29924/netherbane)
-  - Kabank
+  - ![hunter] Kabank
 - [Tome of Fiery Redemption](https://tbc.wowhead.com/item=30447/tome-of-fiery-redemption)
-  - Malachai
+  - ![paladin] Malachai
 - [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
-  - Portalboi, Valletto
+  - ![mage] Portalboi, ![shaman] Valletto
 
 ## Void Reaver
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/47202-void-reaver.jpg" width="200">
 
 - [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
-  - Khamara, Gorkhor, (Mankie), (Muus)
+  - ![druid] Khamara, ![warrior] Gorkhor, ![druid] (Mankie), ![druid] (Muus)
 ---
 - [Wristguards of Determination](https://tbc.wowhead.com/item=32515/wristguards-of-determination)
-  - Malachai
+  - ![paladin] Malachai
 - [Girdle of Zaetar](https://tbc.wowhead.com/item=29984/girdle-of-zaetar)
-  - (Muus)
+  - ![druid] (Muus)
 
 <br/><br/>
 
@@ -132,11 +133,11 @@
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/thumb/c/c5/Astromancer_Solarian.jpg/1200px-Astromancer_Solarian.jpg" width="200">
 
 - [Wand of the Forgotten Star](https://tbc.wowhead.com/item=29982)
-  - Monchul
+  - ![warlock] Monchul
 - [Vambraces of Ending](https://tbc.wowhead.com/item=29966)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Star-Strider Boots](https://tbc.wowhead.com/item=29951)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 
 <br/><br/><br/><br/>
 
@@ -145,39 +146,49 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/412853-kaelthas-sunstrider.jpg" width="200">
 
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
-  - Khamara, Mankie
+  - ![druid] Khamara, ![druid] Mankie
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
-  - Beastwood, Kabank, Portalboi
+  - ![hunter] Beastwood, ![hunter] Kabank, ![mage] Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
-  - Avery, (Valletto)
+  - ![shaman] Avery, ![shaman] (Valletto)
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - Monchul, Beastwood, Malachai, Mankie, Avery, Portalboi, Valletto
+  - ![warlock] Monchul, ![hunter] Beastwood, ![paladin] Malachai, ![druid] Mankie, ![shaman] Avery, ![mage] Portalboi, ![shaman] Valletto
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Band of the Ranger-General](https://tbc.wowhead.com/item=29997)
-  - Beastwood
+  - ![hunter] Beastwood
 - [Leggings of Murderous Intent](https://tbc.wowhead.com/item=29995)
-  - Beastwood
+  - ![hunter] Beastwood
 - [Sunshower Light Cloak](https://tbc.wowhead.com/item=29989/sunshower-light-cloak)
-  - (Mankie)
+  - ![druid] (Mankie)
 - [Sunhawk Leggings](https://tbc.wowhead.com/item=29991/sunhawk-leggings)
-  - Avery
+  - ![shaman] Avery
 - [Gauntlets of the Sun King](https://tbc.wowhead.com/item=29987)
-  - Portalboi
+  - ![mage] Portalboi
 - [The Nexus Key](https://tbc.wowhead.com/item=29988)
-  - Portalboi, Valletto
+  - ![mage] Portalboi, ![shaman] Valletto
 - [Royal Cloak of the Sunstriders](https://tbc.wowhead.com/item=29992)
-  - Portalboi, (Valletto)
+  - ![mage] Portalboi, ![shaman] (Valletto)
 
 ## Trash
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/28963-star-scryer.jpg" width="200">
 
 - [Bands of the Celestial Archer](https://tbc.wowhead.com/item=30026)
-  - Beastwood, Kabank
+  - ![hunter] Beastwood, ![hunter] Kabank
 - [Seventh Ring of the Tirisfalen](https://tbc.wowhead.com/item=30028/seventh-ring-of-the-tirisfalen)
-  - Malachai
+  - ![paladin] Malachai
 <br/><br/><br/><br/><br/><br/>
+
+[druid]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/druid.png
+[hunter]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/hunter.png
+[mage]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/mage.png
+[paladin]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/paladin.png
+[priest]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/priest.png
+[rogue]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/rogue.png
+[shaman]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/shaman.png
+[warlock]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/warlock.png
+[warrior]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/warlock.png
