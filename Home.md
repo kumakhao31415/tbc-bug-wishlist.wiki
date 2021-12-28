@@ -153,7 +153,8 @@
   - ![shaman] Avery, ![shaman] (Valletto)
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - ![warlock] Monchul, ![hunter] Beastwood, ![paladin] Malachai, ![druid] Mankie, ![shaman] Avery, ![mage] Portalboi, ![shaman] Valletto
+  - ![warlock] Monchul, ![hunter] Beastwood, ![paladin] Malachai, ![druid] Mankie, ![shaman] Avery
+  - ![mage] Portalboi, ![shaman] Valletto
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - ![hunter] Beastwood, ![hunter] Kabank
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
