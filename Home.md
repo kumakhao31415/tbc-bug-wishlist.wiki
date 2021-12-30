@@ -29,7 +29,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804048-leotheras-the-blind.jpg" width="200">
 
 - [T5 - Gloves of the Vanquished Defender](https://tbc.wowhead.com/item=30240)
-  - ![druid_bear] Khamara
+  - ![druid_bear] Khamara, ![druid_bear] Quadt
 
 ---
 - [Tsunami Talisman](https://tbc.wowhead.com/item=30627/tsunami-talisman)
@@ -61,6 +61,9 @@
 
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804046-morogrim-tidewalker.jpg" width="200">
 
+- [Razor-Scale Battlecloak](https://tbc.wowhead.com/item=30098)
+  - ![druid_bear] (Quadt)
+
 <br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Lady Vashj
@@ -75,7 +78,7 @@
   - ![paladin_protection] Malachai, ![shaman_restroration] Avery
 ---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
-  - ![druid_bear] Khamara
+  - ![druid_bear] Khamara, ![druid_bear] Quadt
 - [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
   - ![warlock_destruction] Monchul
 - [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
@@ -102,7 +105,7 @@
 <img align="right" src="https://gamepedia.cursecdn.com/wowpedia/9/93/Al'ar2.jpg" width="200">
 
 - [Gloves of the Searing Grip](https://tbc.wowhead.com/item=29947)
-  - ![druid_bear] Khamara, ![warrior_protection] Gorkhor
+  - ![druid_bear] Khamara, ![warrior_protection] Gorkhor, ![druid_bear] Quadt
 - [Talon of the Phoenix](https://tbc.wowhead.com/item=32944)
   - ![hunter_beast] Beastwood
 - [Claw of the Phoenix](https://tbc.wowhead.com/item=29948)
@@ -135,7 +138,7 @@
 - [Wand of the Forgotten Star](https://tbc.wowhead.com/item=29982)
   - ![warlock_destruction] Monchul
 - [Vambraces of Ending](https://tbc.wowhead.com/item=29966)
-  - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
+  - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![druid_bear] (Quadt)
 - [Star-Strider Boots](https://tbc.wowhead.com/item=29951)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 
@@ -146,7 +149,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/412853-kaelthas-sunstrider.jpg" width="200">
 
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
-  - ![druid_bear] Khamara, ![druid_heal] Mankie
+  - ![druid_bear] Khamara, ![druid_heal] Mankie, ![druid_bear] Quadt
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
@@ -154,9 +157,9 @@
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
   - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![paladin_protection] Malachai, ![druid_heal] Mankie, ![shaman_restroration] Avery
-  - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto
+  - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_bear] (Quadt)
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
-  - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
+  - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![druid_bear] (Quadt)
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 - [Band of the Ranger-General](https://tbc.wowhead.com/item=29997)
