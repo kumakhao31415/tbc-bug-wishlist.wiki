@@ -112,8 +112,6 @@
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 - [Netherbane](https://tbc.wowhead.com/item=29924/netherbane)
   - ![hunter_survival] Kabank
-- [Tome of Fiery Redemption](https://tbc.wowhead.com/item=30447/tome-of-fiery-redemption)
-  - ![paladin_protection] Malachai
 - [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
   - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto
 
