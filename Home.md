@@ -12,6 +12,8 @@
   - ![hunter_survival] Kabank
 - [Wraps of Purification](https://tbc.wowhead.com/item=32516/wraps-of-purification)
   - ![priest_discipline] Ailen
+- [Shoulderpads of the Stranger](https://tbc.wowhead.com/item=30055)
+  - ![shaman_enhancement] Windfinder
 
 <br/><br/>
 
@@ -40,6 +42,8 @@
   - ![paladin_protection] Malachai 
 - [Orca-Hide Boots](https://tbc.wowhead.com/item=30092/orca-hide-boots)
   - ![druid_heal] Muus, ![shaman_restroration] (Avery)
+- [True-Aim Stalker Bands](https://tbc.wowhead.com/item=30091)
+  - ![shaman_enhancement] Windfinder
 
 <br/><br/>
 
@@ -81,10 +85,10 @@
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - ![warlock_destruction] Monchul, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
-  - ![paladin_protection] Malachai, ![shaman_restroration] Avery
+  - ![paladin_protection] Malachai, ![shaman_restroration] Avery, ![shaman_enhancement] Windfinder
 ---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
-  - ![druid_bear] Khamara, ![druid_bear] Quadt
+  - ![druid_bear] Khamara, ![druid_bear] Quadt, ![shaman_enhancement] Windfinder
 - [Vestments of the Sea-Witch](https://tbc.wowhead.com/item=30107)
   - ![warlock_destruction] Monchul
 - [Ring of Endless Coils](https://tbc.wowhead.com/item=30109)
@@ -119,7 +123,7 @@
 - [Claw of the Phoenix](https://tbc.wowhead.com/item=29948)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 - [Netherbane](https://tbc.wowhead.com/item=29924/netherbane)
-  - ![hunter_survival] Kabank
+  - ![hunter_survival] Kabank, ![shaman_enhancement] Windfinder
 - [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
   - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_balance] Dudy
 - [Talisman of the Sun King](https://tbc.wowhead.com/item=29923)
@@ -161,7 +165,7 @@
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
-  - ![shaman_restroration] Avery, ![shaman_elemental] (Valletto)
+  - ![shaman_restroration] Avery, ![shaman_elemental] (Valletto), ![shaman_enhancement] Windfinder
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
   - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![paladin_protection] Malachai, ![druid_heal] Mankie, ![shaman_restroration] Avery
