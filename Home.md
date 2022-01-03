@@ -122,7 +122,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/47202-void-reaver.jpg" width="200">
 
 - [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
-  - ![druid_bear] Khamara, ![warrior_protection] Gorkhor, ![druid_heal] (Mankie), ![druid_heal] (Muus)
+  - ![druid_bear] Khamara, ![druid_heal] (Mankie), ![druid_heal] (Muus)
 ---
 - [Wristguards of Determination](https://tbc.wowhead.com/item=32515/wristguards-of-determination)
   - ![paladin_protection] Malachai
