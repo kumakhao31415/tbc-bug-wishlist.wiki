@@ -135,6 +135,8 @@
 
 - [T5 - Pauldrons of the Vanquished Defender](https://tbc.wowhead.com/item=30249)
   - ![druid_bear] Khamara, ![druid_heal] (Mankie), ![druid_heal] (Muus), ![druid_balance] Dudy
+- [T5 - Pauldrons of the Vanquished Champion](https://tbc.wowhead.com/item=30248)
+  - ![shaman_enhancement] Windfinder
 ---
 - [Wristguards of Determination](https://tbc.wowhead.com/item=32515/wristguards-of-determination)
   - ![paladin_protection] Malachai
