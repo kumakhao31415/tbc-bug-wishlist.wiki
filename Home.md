@@ -10,6 +10,8 @@
   - ![hunter_survival] Kabank
 - [Ring of Lethality](https://tbc.wowhead.com/item=30052/ring-of-lethality)
   - ![hunter_survival] Kabank
+- [Wraps of Purification](https://tbc.wowhead.com/item=32516/wraps-of-purification)
+  - ![priest_discipline] Ailen
 
 <br/><br/>
 
@@ -29,7 +31,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804048-leotheras-the-blind.jpg" width="200">
 
 - [T5 - Gloves of the Vanquished Defender](https://tbc.wowhead.com/item=30240)
-  - ![druid_bear] Khamara, ![druid_bear] Quadt, ![druid_balance] Dudy
+  - ![druid_bear] Khamara, ![druid_bear] Quadt, ![druid_balance] Dudy, ![priest_discipline] Ailen
 
 ---
 - [Tsunami Talisman](https://tbc.wowhead.com/item=30627/tsunami-talisman)
@@ -48,7 +50,7 @@
 <img align="right" src="https://vignette.wikia.nocookie.net/wowwiki/images/a/a2/Fathom-Lord_Karathress.jpg/revision/latest?cb=20091227144751" width="200">
 
 - [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
-  - ![warrior_protection] Gorkhor, ![druid_balance] Dudy
+  - ![warrior_protection] Gorkhor, ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
   - ![paladin_protection] Malachai, ![shaman_elemental] Valletto
 ---
@@ -65,6 +67,8 @@
 
 - [Razor-Scale Battlecloak](https://tbc.wowhead.com/item=30098)
   - ![druid_bear] (Quadt)
+- [Luminescent Rod of the Naaru](https://tbc.wowhead.com/item=30080)
+  - ![priest_discipline] Ailen
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -73,7 +77,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/547533-lady-vashj-new-model.jpg" width="200">
 
 - [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
-  - ![druid_bear] Khamara, ![druid_heal] (Mankie), ![druid_balance] Dudy
+  - ![druid_bear] Khamara, ![druid_heal] (Mankie), ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - ![warlock_destruction] Monchul, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
@@ -90,7 +94,9 @@
 - [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 - [Lightfathom Scepter](https://tbc.wowhead.com/item=30108/lightfathom-scepter)
-  - ![druid_heal] Mankie, ![shaman_restroration] Avery
+  - ![druid_heal] Mankie, ![shaman_restroration] Avery, ![priest_discipline] Ailen
+- [Coral Band of the Revived](https://tbc.wowhead.com/item=30110)
+  - ![priest_discipline] Ailen
 
 ## Trash
 
@@ -116,6 +122,8 @@
   - ![hunter_survival] Kabank
 - [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
   - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_balance] Dudy
+- [Talisman of the Sun King](https://tbc.wowhead.com/item=29923)
+  - ![priest_discipline] Ailen
 
 ## Void Reaver
 
@@ -157,7 +165,7 @@
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
   - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![paladin_protection] Malachai, ![druid_heal] Mankie, ![shaman_restroration] Avery
-  - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy
+  - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![druid_bear] (Quadt)
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
@@ -167,7 +175,7 @@
 - [Leggings of Murderous Intent](https://tbc.wowhead.com/item=29995)
   - ![hunter_beast] Beastwood
 - [Sunshower Light Cloak](https://tbc.wowhead.com/item=29989/sunshower-light-cloak)
-  - ![druid_heal] (Mankie)
+  - ![druid_heal] (Mankie), ![priest_discipline] Ailen
 - [Sunhawk Leggings](https://tbc.wowhead.com/item=29991/sunhawk-leggings)
   - ![shaman_restroration] Avery
 - [Gauntlets of the Sun King](https://tbc.wowhead.com/item=29987)
