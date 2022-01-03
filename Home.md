@@ -33,7 +33,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/804048-leotheras-the-blind.jpg" width="200">
 
 - [T5 - Gloves of the Vanquished Defender](https://tbc.wowhead.com/item=30240)
-  - ![druid_bear] Khamara, ![druid_bear] Quadt, ![druid_balance] Dudy, ![priest_discipline] Ailen
+  - ![druid_bear] Khamara, ![druid_bear] Quadt, ![druid_balance] Dudy
 
 ---
 - [Tsunami Talisman](https://tbc.wowhead.com/item=30627/tsunami-talisman)
@@ -56,7 +56,7 @@
 - [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
   - ![warrior_protection] Gorkhor, ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
-  - ![paladin_protection] Malachai, ![shaman_elemental] Valletto
+  - ![shaman_elemental] Valletto
 ---
 - [Bloodsea Brigand's Vest](https://tbc.wowhead.com/item=30101)
   - ![druid_bear] (Khamara)
@@ -81,11 +81,11 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/547533-lady-vashj-new-model.jpg" width="200">
 
 - [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
-  - ![druid_bear] Khamara, ![druid_heal] (Mankie), ![druid_balance] Dudy, ![priest_discipline] Ailen
+  - ![druid_heal] (Mankie), ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - ![warlock_destruction] Monchul, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
-  - ![paladin_protection] Malachai, ![shaman_restroration] Avery, ![shaman_enhancement] Windfinder
+  - ![paladin_protection] Malachai, ![shaman_restroration] Avery
 ---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
   - ![druid_bear] Khamara, ![druid_bear] Quadt, ![shaman_enhancement] Windfinder
@@ -121,7 +121,7 @@
 - [Talon of the Phoenix](https://tbc.wowhead.com/item=32944)
   - ![hunter_beast] Beastwood
 - [Claw of the Phoenix](https://tbc.wowhead.com/item=29948)
-  - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
+  - ![hunter_survival] Kabank
 - [Netherbane](https://tbc.wowhead.com/item=29924/netherbane)
   - ![hunter_survival] Kabank, ![shaman_enhancement] Windfinder
 - [Mindstorm Wristbands](https://tbc.wowhead.com/item=29918)
@@ -167,10 +167,10 @@
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
-  - ![shaman_restroration] Avery, ![shaman_elemental] (Valletto), ![shaman_enhancement] Windfinder
+  - ![shaman_elemental] (Valletto)
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![paladin_protection] Malachai, ![druid_heal] Mankie, ![shaman_restroration] Avery
+  - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![druid_heal] Mankie, ![shaman_restroration] Avery
   - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![druid_bear] (Quadt)
