@@ -85,7 +85,7 @@
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - ![warlock_destruction] Monchul, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
-  - ![paladin_protection] Malachai, ![shaman_restroration] Avery
+  - ![paladin_protection] Malachai, ![shaman_restroration] Avery, ![paladin_holy] Paxrich
 ---
 - [Belt of One-Hundred Deaths](https://tbc.wowhead.com/item=30106)
   - ![druid_bear] Khamara, ![druid_bear] Quadt, ![shaman_enhancement] Windfinder
@@ -98,7 +98,7 @@
 - [Serpent Spine Longbow](https://tbc.wowhead.com/item=30105)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 - [Lightfathom Scepter](https://tbc.wowhead.com/item=30108/lightfathom-scepter)
-  - ![druid_heal] Mankie, ![shaman_restroration] Avery, ![priest_discipline] Ailen
+  - ![druid_heal] Mankie, ![shaman_restroration] Avery, ![priest_discipline] Ailen, ![paladin_holy] Paxrich
 - [Coral Band of the Revived](https://tbc.wowhead.com/item=30110)
   - ![priest_discipline] Ailen
 
@@ -171,7 +171,7 @@
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
   - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![druid_heal] Mankie, ![mage_arcane] Portalboi
-  - ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy, ![priest_discipline] Ailen
+  - ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy, ![priest_discipline] Ailen, ![paladin_holy] Paxrich
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![druid_bear] (Quadt)
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
@@ -181,7 +181,7 @@
 - [Leggings of Murderous Intent](https://tbc.wowhead.com/item=29995)
   - ![hunter_beast] Beastwood
 - [Sunshower Light Cloak](https://tbc.wowhead.com/item=29989/sunshower-light-cloak)
-  - ![druid_heal] (Mankie), ![priest_discipline] Ailen
+  - ![druid_heal] (Mankie), ![priest_discipline] Ailen, ![paladin_holy] Paxrich
 - [Sunhawk Leggings](https://tbc.wowhead.com/item=29991/sunhawk-leggings)
   - ![shaman_restroration] Avery
 - [Gauntlets of the Sun King](https://tbc.wowhead.com/item=29987)
@@ -199,6 +199,8 @@
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank
 - [Seventh Ring of the Tirisfalen](https://tbc.wowhead.com/item=30028/seventh-ring-of-the-tirisfalen)
   - ![paladin_protection] Malachai
+- [Girdle of Fallen Stars](https://tbc.wowhead.com/item=30030)
+  - ![paladin_holy] Paxrich
 <br/><br/><br/><br/><br/><br/>
 
 [druid]: https://raw.githubusercontent.com/kumakhao31415/tbc-bug-wishlist/main/WoW%20Class%20Icons/druid.png
