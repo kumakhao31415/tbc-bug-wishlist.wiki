@@ -170,8 +170,8 @@
   - ![shaman_elemental] (Valletto)
 ---
 - [Verdant Sphere](https://tbc.wowhead.com/item=32405)
-  - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![druid_heal] Mankie, ![shaman_restroration] Avery
-  - ![mage_arcane] Portalboi, ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy, ![priest_discipline] Ailen
+  - ![warlock_destruction] Monchul, ![hunter_beast] Beastwood, ![druid_heal] Mankie, ![mage_arcane] Portalboi
+  - ![shaman_elemental] Valletto, ![druid_bear] (Quadt), ![druid_balance] Dudy, ![priest_discipline] Ailen
 - [Thalassian Wildercloak](https://tbc.wowhead.com/item=29994)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![druid_bear] (Quadt)
 - [Twinblade of the Phoenix](https://tbc.wowhead.com/item=29993)
