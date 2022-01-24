@@ -50,7 +50,7 @@
 <img align="right" src="https://vignette.wikia.nocookie.net/wowwiki/images/a/a2/Fathom-Lord_Karathress.jpg/revision/latest?cb=20091227144751" width="200">
 
 - [T5 - Leggings of the Vanquished Defender](https://tbc.wowhead.com/item=30246)
-  - ![druid_balance] Dudy, ![priest_discipline] Ailen
+  - ![druid_balance] Dudy, ![priest_discipline] Ailen, ![priest_holy] Heav
 - [T5 - Leggings of the Vanquished Champion](https://tbc.wowhead.com/item=30245/leggings-of-the-vanquished-champion)
   - ![shaman_elemental] Valletto
 ---
@@ -77,7 +77,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/547533-lady-vashj-new-model.jpg" width="200">
 
 - [T5 - Helm of the Vanquished Defender](https://tbc.wowhead.com/item=30243)
-  - ![druid_heal] (Mankie), ![druid_balance] Dudy
+  - ![druid_heal] (Mankie), ![druid_balance] Dudy, ![priest_holy] Heav
 - [T5 - Helm of the Vanquished Hero](https://tbc.wowhead.com/item=30244)
   - ![warlock_destruction] Monchul, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Helm of the Vanquished Champion](https://tbc.wowhead.com/item=30242/helm-of-the-vanquished-champion)
@@ -157,7 +157,7 @@
 <img align="right" src="https://wow.zamimg.com/uploads/screenshots/normal/412853-kaelthas-sunstrider.jpg" width="200">
 
 - [T5 - Chestguard of the Vanquished Defender](https://tbc.wowhead.com/item=30237)
-  - ![druid_bear] Khamara, ![druid_bear] Quadt
+  - ![druid_bear] Khamara, ![druid_bear] Quadt, ![priest_holy] Heav
 - [T5 - Chestguard of the Vanquished Hero](https://tbc.wowhead.com/item=30139)
   - ![hunter_beast] Beastwood, ![hunter_survival] Kabank, ![mage_arcane] Portalboi
 - [T5 - Chestguard of the Vanquished Champion](https://tbc.wowhead.com/item=30236)
